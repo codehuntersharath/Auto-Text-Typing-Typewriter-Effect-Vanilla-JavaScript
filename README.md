@@ -29,6 +29,24 @@ Perfect for hero sections, landing pages, portfolios, and modern UI designs.
 
 ---
 
+## 🌐 Live Demo
+<p align="center">
+  <a href="https://codehuntersharath.github.io/Auto-Text-Typing-Typewriter-Effect-Vanilla-JavaScript">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-blue" />
+  </a>
+  <a href="https://youtu.be/RV800s2EKI0">
+    <img src="https://img.shields.io/badge/🎥%20YouTube-Tutorial-red" />
+  </a>
+  <a href="https://github.com/codehuntersharath/Auto-Text-Typing-Typewriter-Effect-Vanilla-JavaScript/stargazers">
+    <img src="https://img.shields.io/badge/⭐%20Star-Repo-yellow" />
+  </a>
+</p>
+
+🚀 Try the application live here:  
+👉 **https://codehuntersharath.github.io/Auto-Text-Typing-Typewriter-Effect-Vanilla-JavaScript/**
+
+---
+
 ## 🎥 Full Video Tutorial
 Learn how this project is built step-by-step on YouTube:  
 
@@ -151,3 +169,4 @@ This project is created for **educational purposes**.
 ---
 
 **Built with ❤️ by Sharathchandar K**
+
